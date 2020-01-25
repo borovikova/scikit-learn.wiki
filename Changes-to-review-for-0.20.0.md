@@ -8,15 +8,12 @@ W[EB]
 _____________
 ## EK
 -----
-- |MajorFeature| Added :class:`multioutput.RegressorChain` for multi-target
-  regression. :issue:`9257` by :user:`Kumar Ashutosh <thechargedneutron>`.
- -----
 - |API| Changed ValueError exception raised in
   :class:`model_selection.ParameterSampler` to a UserWarning for case where the
   class is instantiated with a greater value of ``n_iter`` than the total space
   of parameters in the parameter grid. ``n_iter`` now acts as an upper bound on
   iterations. :issue:`10982` by :user:`Juliet Lawton <julietcl>`
-
+ -----
 - |API| Invalid input for :class:`model_selection.ParameterGrid` now
   raises TypeError.
   :issue:`10928` by :user:`Solutus Immensus <solutusimmensus>`
