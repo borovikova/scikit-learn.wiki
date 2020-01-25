@@ -7,20 +7,13 @@ W[EB]
 
 ## EK
 -----
-  - |MajorFeature| Expanded :class:`preprocessing.OneHotEncoder` to allow to
-  encode categorical string features as a numeric array using a one-hot (or
-  dummy) encoding scheme, and added :class:`preprocessing.OrdinalEncoder` to
-  convert to ordinal integers. Those two classes now handle encoding of all
-  feature types (also handles string-valued features) and derives the
-  categories based on the unique values in the features instead of the maximum
-  value in the features. :issue:`9151` and :issue:`10521` by :user:`Vighnesh
-  Birodkar <vighneshbirodkar>` and `Joris Van den Bossche`_.
------
+
 
   - |Feature| The ``predict`` method of :class:`pipeline.Pipeline` now passes
   keyword arguments on to the pipeline's last estimator, enabling the use of
   parameters such as ``return_std`` in a pipeline with caution.
   :issue:`9304` by :user:`Breno Freitas <brenolf>`.
+-----
 
 - |API| :class:`pipeline.FeatureUnion` now supports ``'drop'`` as a transformer
   to drop features. :issue:`11144` by :user:`Thomas Fan <thomasjpfan>`.
