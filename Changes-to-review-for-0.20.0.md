@@ -1,13 +1,9 @@
 W[EB]
-multioutput.py
-* MultiOutputRegressor 
-* MultiOutputClassifier
-
-___________
-
 pipeline.py
 * FeatureUnion
 * make_union
+
+-----
 
 `_graph_lasso`
 GraphicalLassoCV
