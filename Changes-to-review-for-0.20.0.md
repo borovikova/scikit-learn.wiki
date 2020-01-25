@@ -10,7 +10,7 @@ W[EB]
   - |MajorFeature| Added :class:`preprocessing.KBinsDiscretizer` for turning
   continuous features into categorical or one-hot encoded
   features.
---
+-----
 
   - |MajorFeature| Expanded :class:`preprocessing.OneHotEncoder` to allow to
   encode categorical string features as a numeric array using a one-hot (or
