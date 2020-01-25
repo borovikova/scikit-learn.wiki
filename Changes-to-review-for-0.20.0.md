@@ -1,9 +1,4 @@
 W[EB]
-pipeline.py
-* FeatureUnion
-* make_union
-
------
 
 `_graph_lasso`
 GraphicalLassoCV
