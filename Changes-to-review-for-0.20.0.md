@@ -7,13 +7,10 @@ W[EB]
 
 ## EK
 ----
-- |MajorFeature| Added :class:`preprocessing.PowerTransformer`, which
-  implements the Yeo-Johnson and Box-Cox power transformations. Power
----
-
   - |MajorFeature| Added :class:`preprocessing.KBinsDiscretizer` for turning
   continuous features into categorical or one-hot encoded
   features.
+--
 
   - |MajorFeature| Expanded :class:`preprocessing.OneHotEncoder` to allow to
   encode categorical string features as a numeric array using a one-hot (or
