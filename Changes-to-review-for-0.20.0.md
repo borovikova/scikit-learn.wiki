@@ -1,10 +1,3 @@
-
-W[EB]
---------------
-  - |Feature| :class:`preprocessing.OneHotEncoder` now supports the
-  :term:`get_feature_names` method to obtain the transformed feature names.
-----------------
-
 ## EK
 -----
 
@@ -15,10 +8,12 @@ W[EB]
   :issue:`9304` by :user:`Breno Freitas <brenolf>`.
 -----
 
+W[EB]
+_________
+
 - |API| :class:`pipeline.FeatureUnion` now supports ``'drop'`` as a transformer
   to drop features. :issue:`11144` by :user:`Thomas Fan <thomasjpfan>`.
-
-
+___________
   - |Feature| Novelty detection with :class:`neighbors.LocalOutlierFactor`:
   Add a ``novelty`` parameter to :class:`neighbors.LocalOutlierFactor`. When
   ``novelty`` is set to True, :class:`neighbors.LocalOutlierFactor` can then
