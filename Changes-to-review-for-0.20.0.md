@@ -13,18 +13,13 @@ GridSearchCV
 RandomizedSearchCV
 
 ----EK---
- - |Feature| :func:`utils.check_array` and :func:`utils.check_X_y` now have
-  ``accept_large_sparse`` to control whether scipy.sparse matrices with 64-bit
-  indices should be rejected.
----------
-
 - |API| The NaN marker for the missing values has been changed
   between the :class:`preprocessing.Imputer` and the
   :class:`impute.SimpleImputer`.
   ``missing_values='NaN'`` should now be
   ``missing_values=np.nan``. :issue:`11211` by
   :user:`Jeremie du Boisberranger <jeremiedbb>`.
-
+-----------
 
 - |API| The ``axis`` parameter that was in
   :class:`preprocessing.Imputer` is no longer present in
