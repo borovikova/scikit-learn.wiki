@@ -1,12 +1,3 @@
-W[EB]
-
-`_graph_lasso`
-GraphicalLassoCV
-
-`_search`
-GridSearchCV
-RandomizedSearchCV
-
 # EK
 ----
 - |Feature| A parameter ``check_inverse`` was added to
@@ -14,9 +5,11 @@ RandomizedSearchCV
   ``inverse_func`` are the inverse of each other.
 
 -------
+W[EB]
+--------------
   - |Feature| :class:`preprocessing.OneHotEncoder` now supports the
   :term:`get_feature_names` method to obtain the transformed feature names.
-
+----------------
 
 - |MajorFeature| Added :class:`preprocessing.PowerTransformer`, which
   implements the Yeo-Johnson and Box-Cox power transformations. Power
