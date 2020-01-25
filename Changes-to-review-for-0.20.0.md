@@ -8,22 +8,11 @@ W[EB]
 _____________
 ## EK
 -----
-- |API| Changed ValueError exception raised in
-  :class:`model_selection.ParameterSampler` to a UserWarning for case where the
-  class is instantiated with a greater value of ``n_iter`` than the total space
-  of parameters in the parameter grid. ``n_iter`` now acts as an upper bound on
-  iterations. :issue:`10982` by :user:`Juliet Lawton <julietcl>`
- -----
-- |API| Invalid input for :class:`model_selection.ParameterGrid` now
-  raises TypeError.
-  :issue:`10928` by :user:`Solutus Immensus <solutusimmensus>`
-
-
 - |API| The default number of cross-validation folds ``cv`` and the default
   number of splits ``n_splits`` in the :class:`model_selection.KFold`-like
   splitters will change from 3 to 5 in 0.22 as 3-fold has a lot of variance.
   :issue:`11557` by :user:`Alexandre Boucaud <aboucaud>`.
-
+ -----
 - |API| The default of ``iid`` parameter of :class:`model_selection.GridSearchCV`
   and :class:`model_selection.RandomizedSearchCV` will change from ``True`` to
   ``False`` in version 0.22 to correspond to the standard definition of
