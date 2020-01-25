@@ -8,14 +8,10 @@ W[EB]
 _____________
 ## EK
 -----
-- |MajorFeature| Added :class:`naive_bayes.ComplementNB`, which implements the
-  Complement Naive Bayes classifier described in Rennie et al. (2003).
-:issue:`8190` by :user:`Michael A. Alcorn <airalcorn2>`.
- ----- 
 - |Feature| Add `var_smoothing` parameter in :class:`naive_bayes.GaussianNB`
   to give a precise control over variances calculation.
   :issue:`9681` by :user:`Dmitry Mottl <Mottl>`.
-
+ -----
 - |MajorFeature| Added :class:`multioutput.RegressorChain` for multi-target
   regression. :issue:`9257` by :user:`Kumar Ashutosh <thechargedneutron>`.
 
