@@ -7,12 +7,9 @@ GraphicalLassoCV
 GridSearchCV
 RandomizedSearchCV
 
-----EK---
-- |API| The ``axis`` parameter that was in
-  :class:`preprocessing.Imputer` is no longer present in
-  :class:`impute.SimpleImputer`. The behavior is equivalent
-  to ``axis=0`` (impute along columns). 
+# EK
 ----
+
 
 - |API| Deprecate ``n_values`` and ``categorical_features`` parameters and
   ``active_features_``, ``feature_indices_`` and ``n_values_`` attributes
@@ -21,7 +18,7 @@ RandomizedSearchCV
   new ``categories_`` attribute. Selecting the categorical features with
   the ``categorical_features`` parameter is now better supported using the
   :class:`compose.ColumnTransformer`.
-
+-------
 - |Feature| A parameter ``check_inverse`` was added to
   :class:`preprocessing.FunctionTransformer` to ensure that ``func`` and
   ``inverse_func`` are the inverse of each other.
