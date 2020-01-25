@@ -12,29 +12,11 @@ GraphicalLassoCV
 GridSearchCV
 RandomizedSearchCV
 
----
-W -- Ellen--
-.
-- |Feature| |API| More consistent outlier detection API:
-  Add a ``score_samples`` method in :class:`svm.OneClassSVM`,
-  :class:`ensemble.IsolationForest`, :class:`neighbors.LocalOutlierFactor`,
-  :class:`covariance.EllipticEnvelope`. It allows to access raw score
-  functions from original papers. A new ``offset_`` parameter allows to link
-  ``score_samples`` and ``decision_function`` methods.
-  The ``contamination`` parameter of :class:`ensemble.IsolationForest` and
-  :class:`neighbors.LocalOutlierFactor` ``decision_function`` methods is used
-  to define this ``offset_`` such that outliers (resp. inliers) have negative (resp.
-  positive) ``decision_function`` values. By default, ``contamination`` is
-  kept unchanged to 0.1 for a deprecation period. In 0.22, it will be set to "auto",
-  thus using method-specific score offsets.
-  In :class:`covariance.EllipticEnvelope` ``decision_function`` method, the
-  ``raw_values`` parameter is deprecated as the shifted Mahalanobis distance
-  will be always returned in 0.22.
-----
+----EK---
  - |Feature| :func:`utils.check_array` and :func:`utils.check_X_y` now have
   ``accept_large_sparse`` to control whether scipy.sparse matrices with 64-bit
   indices should be rejected.
-
+---------
 
 - |API| The NaN marker for the missing values has been changed
   between the :class:`preprocessing.Imputer` and the
