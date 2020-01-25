@@ -1,11 +1,5 @@
 
 
-
-
-W[EB]
----
-|Feature| A utility method :func:`sklearn.show_versions()` was added to print out information relevant for debugging. 
-_____________
 ## EK
 -----
  - |Feature| Expose `error_score` parameter in
@@ -17,6 +11,8 @@ _____________
   :issue:`11576` by :user:`Samuel O. Ronsin <samronsin>`.
 
  -----
+W[EB]
+_________
 
 - |Feature| New ``refit_time_`` attribute will be stored in
   :class:`model_selection.GridSearchCV` and
@@ -24,7 +20,7 @@ _____________
   This will allow measuring the complete time it takes to perform
   hyperparameter optimization and refitting the best model on the whole
   dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
-
+___________
 
 - |Feature| Add `return_estimator` parameter in
   :func:`model_selection.cross_validate` to return estimators fitted on each
