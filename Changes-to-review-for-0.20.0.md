@@ -1,13 +1,9 @@
-W:
-________
-# n_jobs
-multiclass.py
-* OutputCodeClassifier	
-__________
-
+W[EB]
 multioutput.py
 * MultiOutputRegressor 
 * MultiOutputClassifier
+
+___________
 
 pipeline.py
 * FeatureUnion
