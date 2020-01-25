@@ -8,15 +8,6 @@ W[EB]
 _____________
 ## EK
 -----
-- |API| The default of ``iid`` parameter of :class:`model_selection.GridSearchCV`
-  and :class:`model_selection.RandomizedSearchCV` will change from ``True`` to
-  ``False`` in version 0.22 to correspond to the standard definition of
-  cross-validation, and the parameter will be removed in version 0.24
-  altogether. This parameter is of greatest practical significance where the
-  sizes of different test sets in cross-validation were very unequal, i.e. in
-  group-based CV strategies. :issue:`9085` by :user:`Laurent Direr <ldirer>`
-  and `Andreas Müller`_.
- -----
  - |Feature| Expose `error_score` parameter in
   :func:`model_selection.cross_validate`,
   :func:`model_selection.cross_val_score`,
@@ -24,6 +15,8 @@ _____________
   :func:`model_selection.validation_curve` to control the behavior triggered
   when an error occurs in :func:`model_selection._fit_and_score`.
   :issue:`11576` by :user:`Samuel O. Ronsin <samronsin>`.
+
+ -----
 
 - |Feature| New ``refit_time_`` attribute will be stored in
   :class:`model_selection.GridSearchCV` and
