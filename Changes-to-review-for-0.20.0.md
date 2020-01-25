@@ -1,19 +1,15 @@
-# EK
-----
-- |Feature| A parameter ``check_inverse`` was added to
-  :class:`preprocessing.FunctionTransformer` to ensure that ``func`` and
-  ``inverse_func`` are the inverse of each other.
 
--------
 W[EB]
 --------------
   - |Feature| :class:`preprocessing.OneHotEncoder` now supports the
   :term:`get_feature_names` method to obtain the transformed feature names.
 ----------------
 
+## EK
+----
 - |MajorFeature| Added :class:`preprocessing.PowerTransformer`, which
   implements the Yeo-Johnson and Box-Cox power transformations. Power
-
+---
 
   - |MajorFeature| Added :class:`preprocessing.KBinsDiscretizer` for turning
   continuous features into categorical or one-hot encoded
