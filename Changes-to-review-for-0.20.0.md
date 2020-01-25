@@ -8,13 +8,9 @@ W[EB]
 _____________
 ## EK
 -----
-- |Feature| Add `var_smoothing` parameter in :class:`naive_bayes.GaussianNB`
-  to give a precise control over variances calculation.
-  :issue:`9681` by :user:`Dmitry Mottl <Mottl>`.
- -----
 - |MajorFeature| Added :class:`multioutput.RegressorChain` for multi-target
   regression. :issue:`9257` by :user:`Kumar Ashutosh <thechargedneutron>`.
-
+ -----
 - |API| Changed ValueError exception raised in
   :class:`model_selection.ParameterSampler` to a UserWarning for case where the
   class is instantiated with a greater value of ``n_iter`` than the total space
