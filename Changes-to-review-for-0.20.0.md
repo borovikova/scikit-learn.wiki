@@ -1,20 +1,15 @@
-## EK
------
-  - |Feature| Novelty detection with :class:`neighbors.LocalOutlierFactor`:
-  Add a ``novelty`` parameter to :class:`neighbors.LocalOutlierFactor`. When
-  ``novelty`` is set to True, :class:`neighbors.LocalOutlierFactor` can then
-  be used for novelty detection, i.e. predict on new unseen data. Available
-  prediction methods are ``predict``, ``decision_function`` and
-  ``score_samples``. By default, ``novelty`` is set to ``False``, and only
-  the ``fit_predict`` method is avaiable.
-  By :user:`Albert Thomas <albertcthomas>`.
+
+
 
 
 W[EB]
 ---
 |Feature| A utility method :func:`sklearn.show_versions()` was added to print out information relevant for debugging. 
 _____________
+## EK
+-----
 ## - |MajorFeature| A new configuration parameter, ``working_memory`` was added to control memory consumption limits in chunked operations, such as the new :func:`metrics.pairwise_distances_chunked`. 
+---
 
 - |Feature| Add ``sample_weight`` parameter to the fit method of
   :class:`neighbors.KernelDensity` to enable weighting in kernel density
