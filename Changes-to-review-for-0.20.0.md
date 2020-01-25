@@ -8,14 +8,12 @@ W[EB]
 _____________
 ## EK
 -----
-## - |MajorFeature| A new configuration parameter, ``working_memory`` was added to control memory consumption limits in chunked operations, such as the new :func:`metrics.pairwise_distances_chunked`. 
----
 
 - |Feature| Add ``sample_weight`` parameter to the fit method of
   :class:`neighbors.KernelDensity` to enable weighting in kernel density
   estimation.
   :issue:`4394` by :user:`Samuel O. Ronsin <samronsin>`.
-
+-----
 - |MajorFeature| Added :class:`naive_bayes.ComplementNB`, which implements the
   Complement Naive Bayes classifier described in Rennie et al. (2003).
   :issue:`8190` by :user:`Michael A. Alcorn <airalcorn2>`.
