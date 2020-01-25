@@ -1,19 +1,12 @@
-## EK
------
-
-
-  - |Feature| The ``predict`` method of :class:`pipeline.Pipeline` now passes
-  keyword arguments on to the pipeline's last estimator, enabling the use of
-  parameters such as ``return_std`` in a pipeline with caution.
-  :issue:`9304` by :user:`Breno Freitas <brenolf>`.
------
-
 W[EB]
 _________
 
 - |API| :class:`pipeline.FeatureUnion` now supports ``'drop'`` as a transformer
   to drop features. :issue:`11144` by :user:`Thomas Fan <thomasjpfan>`.
 ___________
+
+## EK
+-----
   - |Feature| Novelty detection with :class:`neighbors.LocalOutlierFactor`:
   Add a ``novelty`` parameter to :class:`neighbors.LocalOutlierFactor`. When
   ``novelty`` is set to True, :class:`neighbors.LocalOutlierFactor` can then
@@ -23,6 +16,7 @@ ___________
   the ``fit_predict`` method is avaiable.
   By :user:`Albert Thomas <albertcthomas>`.
 
+---
   ## |Feature| A utility method :func:`sklearn.show_versions()` was added to print out information relevant for debugging. 
 
 ## - |MajorFeature| A new configuration parameter, ``working_memory`` was added to control memory consumption limits in chunked operations, such as the new :func:`metrics.pairwise_distances_chunked`. 
