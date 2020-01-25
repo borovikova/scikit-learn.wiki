@@ -8,19 +8,11 @@ GridSearchCV
 RandomizedSearchCV
 
 ----EK---
-- |API| The NaN marker for the missing values has been changed
-  between the :class:`preprocessing.Imputer` and the
-  :class:`impute.SimpleImputer`.
-  ``missing_values='NaN'`` should now be
-  ``missing_values=np.nan``. :issue:`11211` by
-  :user:`Jeremie du Boisberranger <jeremiedbb>`.
------------
-
 - |API| The ``axis`` parameter that was in
   :class:`preprocessing.Imputer` is no longer present in
   :class:`impute.SimpleImputer`. The behavior is equivalent
   to ``axis=0`` (impute along columns). 
-
+----
 
 - |API| Deprecate ``n_values`` and ``categorical_features`` parameters and
   ``active_features_``, ``feature_indices_`` and ``n_values_`` attributes
