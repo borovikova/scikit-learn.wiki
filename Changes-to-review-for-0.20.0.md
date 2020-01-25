@@ -10,15 +10,11 @@ _________
 ___________
 ## EK
 -----
-- |Feature| Add `return_estimator` parameter in
-  :func:`model_selection.cross_validate` to return estimators fitted on each
-  split. :issue:`9686` by :user:`Aurélien Bellet <bellet>`.
-----
 - |Feature| Added function :term:`fit_predict` to :class:`mixture.GaussianMixture`
   and :class:`mixture.GaussianMixture`, which is essentially equivalent to
   calling :term:`fit` and :term:`predict`. :issue:`10336` by :user:`Shu Haoran
   <haoranShu>` and :user:`Andrew Peng <Andrew-peng>`.
-
+----
 - |Feature| Added function :term:`fit_predict` to :class:`mixture.GaussianMixture`
   and :class:`mixture.GaussianMixture`, which is essentially equivalent to
   calling :term:`fit` and :term:`predict`.
