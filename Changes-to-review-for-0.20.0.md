@@ -14,7 +14,8 @@ RandomizedSearchCV
 
 ---
 W -- Ellen--
-- |Feature| |API| A ``behaviour`` parameter has been introduced in :class:`ensemble.IsolationForest` to ensure backward compatibility.- |Feature| |API| More consistent outlier detection API:
+.
+- |Feature| |API| More consistent outlier detection API:
   Add a ``score_samples`` method in :class:`svm.OneClassSVM`,
   :class:`ensemble.IsolationForest`, :class:`neighbors.LocalOutlierFactor`,
   :class:`covariance.EllipticEnvelope`. It allows to access raw score
