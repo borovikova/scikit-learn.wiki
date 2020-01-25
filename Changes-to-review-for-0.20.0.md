@@ -1,16 +1,3 @@
-
-
-## EK
------
- - |Feature| Expose `error_score` parameter in
-  :func:`model_selection.cross_validate`,
-  :func:`model_selection.cross_val_score`,
-  :func:`model_selection.learning_curve` and
-  :func:`model_selection.validation_curve` to control the behavior triggered
-  when an error occurs in :func:`model_selection._fit_and_score`.
-  :issue:`11576` by :user:`Samuel O. Ronsin <samronsin>`.
-
- -----
 W[EB]
 _________
 
@@ -21,11 +8,12 @@ _________
   hyperparameter optimization and refitting the best model on the whole
   dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
 ___________
-
+## EK
+-----
 - |Feature| Add `return_estimator` parameter in
   :func:`model_selection.cross_validate` to return estimators fitted on each
   split. :issue:`9686` by :user:`Aurélien Bellet <bellet>`.
-
+----
 - |Feature| Added function :term:`fit_predict` to :class:`mixture.GaussianMixture`
   and :class:`mixture.GaussianMixture`, which is essentially equivalent to
   calling :term:`fit` and :term:`predict`. :issue:`10336` by :user:`Shu Haoran
