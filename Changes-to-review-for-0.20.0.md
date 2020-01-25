@@ -10,9 +10,9 @@
   By :user:`Albert Thomas <albertcthomas>`.
 
 
-# W[EB]
+W[EB]
 ---
-  ## |Feature| A utility method :func:`sklearn.show_versions()` was added to print out information relevant for debugging. 
+|Feature| A utility method :func:`sklearn.show_versions()` was added to print out information relevant for debugging. 
 _____________
 ## - |MajorFeature| A new configuration parameter, ``working_memory`` was added to control memory consumption limits in chunked operations, such as the new :func:`metrics.pairwise_distances_chunked`. 
 
