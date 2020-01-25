@@ -9,14 +9,10 @@ _________
   dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
 ___________
 ## EK
-- |Feature| Added ``output_dict`` parameter in :func:`metrics.classification_report`
-  to return classification statistics as dictionary.
-  :issue:`11160` by :user:`Dan Barkhorn <danielbarkhorn>`.
------
-
 - |MajorFeature| Added the :func:`metrics.davies_bouldin_score` metric for
   evaluation of clustering models without a ground truth. :issue:`10827` by
   :user:`Luis Osa <logc>`.
+-------------
 
 - |MajorFeature| Added the :func:`metrics.balanced_accuracy_score` metric and
   a corresponding ``'balanced_accuracy'`` scorer for binary and multiclass
