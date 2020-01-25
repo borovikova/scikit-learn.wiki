@@ -9,20 +9,11 @@ RandomizedSearchCV
 
 # EK
 ----
-
-
-- |API| Deprecate ``n_values`` and ``categorical_features`` parameters and
-  ``active_features_``, ``feature_indices_`` and ``n_values_`` attributes
-  of :class:`preprocessing.OneHotEncoder`. The ``n_values`` parameter can be
-  replaced with the new ``categories`` parameter, and the attributes with the
-  new ``categories_`` attribute. Selecting the categorical features with
-  the ``categorical_features`` parameter is now better supported using the
-  :class:`compose.ColumnTransformer`.
--------
 - |Feature| A parameter ``check_inverse`` was added to
   :class:`preprocessing.FunctionTransformer` to ensure that ``func`` and
   ``inverse_func`` are the inverse of each other.
 
+-------
   - |Feature| :class:`preprocessing.OneHotEncoder` now supports the
   :term:`get_feature_names` method to obtain the transformed feature names.
 
