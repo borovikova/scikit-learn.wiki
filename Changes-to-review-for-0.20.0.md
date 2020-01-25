@@ -12,17 +12,8 @@ GraphicalLassoCV
 GridSearchCV
 RandomizedSearchCV
 
-
-W[EK] ## |API| Changed warning type from :class:`UserWarning` to 
-* :class:`exceptions.ConvergenceWarning` for failing convergence in :func:`linear_model.logistic_regression_path`,
-* :class:`linear_model.RANSACRegressor`, 
-* :func:`linear_model.ridge_regression`,
-* :class:`gaussian_process.GaussianProcessRegressor`, 
-* :class:`gaussian_process.GaussianProcessClassifier`,
-* :func:`decomposition.fastica`, :class:`cross_decomposition.PLSCanonical`,
-* :class:`cluster.AffinityPropagation`
-*  :class:`cluster.Birch`.
-
+---
+W -- Ellen--
 - |Feature| |API| A ``behaviour`` parameter has been introduced in :class:`ensemble.IsolationForest` to ensure backward compatibility.- |Feature| |API| More consistent outlier detection API:
   Add a ``score_samples`` method in :class:`svm.OneClassSVM`,
   :class:`ensemble.IsolationForest`, :class:`neighbors.LocalOutlierFactor`,
@@ -38,7 +29,7 @@ W[EK] ## |API| Changed warning type from :class:`UserWarning` to
   In :class:`covariance.EllipticEnvelope` ``decision_function`` method, the
   ``raw_values`` parameter is deprecated as the shifted Mahalanobis distance
   will be always returned in 0.22.
-
+----
  - |Feature| :func:`utils.check_array` and :func:`utils.check_X_y` now have
   ``accept_large_sparse`` to control whether scipy.sparse matrices with 64-bit
   indices should be rejected.
