@@ -9,13 +9,10 @@ _________
   dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
 ___________
 ## EK
------
-- |Feature| :func:`metrics.label_ranking_average_precision_score` now supports
-  ``sample_weight``.
-----
 - |Feature| :func:`metrics.average_precision_score` now supports binary
   ``y_true`` other than ``{0, 1}`` or ``{-1, 1}`` through ``pos_label``
   parameter. :issue:`9980` by :user:`Hanmin Qin <qinhanmin2014>`.
+----
 
 
 - |Feature| Added control over the normalization in
