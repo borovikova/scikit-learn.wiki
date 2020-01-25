@@ -8,11 +8,6 @@ W[EB]
 _____________
 ## EK
 -----
-- |API| The default number of cross-validation folds ``cv`` and the default
-  number of splits ``n_splits`` in the :class:`model_selection.KFold`-like
-  splitters will change from 3 to 5 in 0.22 as 3-fold has a lot of variance.
-  :issue:`11557` by :user:`Alexandre Boucaud <aboucaud>`.
- -----
 - |API| The default of ``iid`` parameter of :class:`model_selection.GridSearchCV`
   and :class:`model_selection.RandomizedSearchCV` will change from ``True`` to
   ``False`` in version 0.22 to correspond to the standard definition of
@@ -21,7 +16,7 @@ _____________
   sizes of different test sets in cross-validation were very unequal, i.e. in
   group-based CV strategies. :issue:`9085` by :user:`Laurent Direr <ldirer>`
   and `Andreas Müller`_.
-
+ -----
  - |Feature| Expose `error_score` parameter in
   :func:`model_selection.cross_validate`,
   :func:`model_selection.cross_val_score`,
