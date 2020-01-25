@@ -9,18 +9,10 @@ _________
   dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
 ___________
 ## EK
-- |Feature| Added control over the normalization in
-  :func:`metrics.normalized_mutual_info_score` and
-  :func:`metrics.adjusted_mutual_info_score` via the ``average_method``
-  parameter. In version 0.22, the default normalizer for each will become
-  the *arithmetic* mean of the entropies of each clustering. :issue:`11124` by
-  :user:`Arya McCarthy <aryamccarthy>`.
------
-
 - |Feature| Added ``output_dict`` parameter in :func:`metrics.classification_report`
   to return classification statistics as dictionary.
   :issue:`11160` by :user:`Dan Barkhorn <danielbarkhorn>`.
-
+-----
 
 - |MajorFeature| Added the :func:`metrics.davies_bouldin_score` metric for
   evaluation of clustering models without a ground truth. :issue:`10827` by
