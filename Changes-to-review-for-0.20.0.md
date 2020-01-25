@@ -13,10 +13,10 @@ pipeline.py
 * FeatureUnion
 * make_union
 
-_graph_lasso
+`_graph_lasso`
 GraphicalLassoCV
 
-_search
+`_search`
 GridSearchCV
 RandomizedSearchCV
 
