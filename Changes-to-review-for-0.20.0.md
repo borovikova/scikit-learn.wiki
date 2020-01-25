@@ -21,7 +21,7 @@ GridSearchCV
 RandomizedSearchCV
 
 
-## |API| Changed warning type from :class:`UserWarning` to 
+W[EK] ## |API| Changed warning type from :class:`UserWarning` to 
 * :class:`exceptions.ConvergenceWarning` for failing convergence in :func:`linear_model.logistic_regression_path`,
 * :class:`linear_model.RANSACRegressor`, 
 * :func:`linear_model.ridge_regression`,
