@@ -6,12 +6,7 @@ W[EB]
 ----------------
 
 ## EK
-----
-  - |MajorFeature| Added :class:`preprocessing.KBinsDiscretizer` for turning
-  continuous features into categorical or one-hot encoded
-  features.
 -----
-
   - |MajorFeature| Expanded :class:`preprocessing.OneHotEncoder` to allow to
   encode categorical string features as a numeric array using a one-hot (or
   dummy) encoding scheme, and added :class:`preprocessing.OrdinalEncoder` to
@@ -20,7 +15,7 @@ W[EB]
   categories based on the unique values in the features instead of the maximum
   value in the features. :issue:`9151` and :issue:`10521` by :user:`Vighnesh
   Birodkar <vighneshbirodkar>` and `Joris Van den Bossche`_.
-
+-----
 
   - |Feature| The ``predict`` method of :class:`pipeline.Pipeline` now passes
   keyword arguments on to the pipeline's last estimator, enabling the use of
