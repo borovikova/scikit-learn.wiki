@@ -6,13 +6,6 @@
 
 W[EB]
 
-- |MajorFeature| Added the :func:`metrics.balanced_accuracy_score` metric and
-  a corresponding ``'balanced_accuracy'`` scorer for binary and multiclass
-  classification. :issue:`8066` by :user:`xyguo` and :user:`Aman Dalmia
-  <dalmia>`, and :issue:`10587` by `Joel Nothman`_.
-
--------------
-
 - |Feature| Partial AUC is available via ``max_fpr`` parameter in
   :func:`metrics.roc_auc_score`. :issue:`3840` by
   :user:`Alexander Niederbühl <Alexander-N>`.
