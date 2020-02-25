@@ -1,23 +1,17 @@
-W[EB]
-_________
-
-- |Feature| New ``refit_time_`` attribute will be stored in
-  :class:`model_selection.GridSearchCV` and
-  :class:`model_selection.RandomizedSearchCV` if ``refit`` is set to ``True``.
-  This will allow measuring the complete time it takes to perform
-  hyperparameter optimization and refitting the best model on the whole
-  dataset. :issue:`11310` by :user:`Matthias Feurer <mfeurer>`.
-___________
 ## EK
 - |MajorFeature| Added the :func:`metrics.davies_bouldin_score` metric for
   evaluation of clustering models without a ground truth. :issue:`10827` by
   :user:`Luis Osa <logc>`.
 -------------
 
+W[EB]
+
 - |MajorFeature| Added the :func:`metrics.balanced_accuracy_score` metric and
   a corresponding ``'balanced_accuracy'`` scorer for binary and multiclass
   classification. :issue:`8066` by :user:`xyguo` and :user:`Aman Dalmia
   <dalmia>`, and :issue:`10587` by `Joel Nothman`_.
+
+-------------
 
 - |Feature| Partial AUC is available via ``max_fpr`` parameter in
   :func:`metrics.roc_auc_score`. :issue:`3840` by
