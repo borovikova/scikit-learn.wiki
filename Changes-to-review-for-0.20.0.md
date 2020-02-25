@@ -11,13 +11,6 @@ Scorers don't have docstrings:
 
 W[EB]
 
-  - |API| Deprecate ``precomputed`` parameter in function
-  :func:`manifold.t_sne.trustworthiness`. Instead, the new parameter
-  ``metric`` should be used with any compatible metric including
-  'precomputed', in which case the input matrix ``X`` should be a matrix of
-  pairwise distances or squared distances. :issue:`9775` by
-  :user:`William de Vazelhes <wdevazelhes>`.
-
 - |Fix| Fixed a bug in :class:`linear_model.SGDClassifier`,
   :class:`linear_model.SGDRegressor`,
   :class:`linear_model.PassiveAggressiveClassifier`,
