@@ -1,3 +1,8 @@
+Scorers don't have docstrings:
+
+- |Feature| A scorer based on :func:`metrics.brier_score_loss` is also
+  available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
+
 ## EK
 - |MajorFeature| Added the :func:`metrics.davies_bouldin_score` metric for
   evaluation of clustering models without a ground truth. :issue:`10827` by
@@ -5,9 +10,6 @@
 -------------
 
 W[EB]
-
-- |Feature| A scorer based on :func:`metrics.brier_score_loss` is also
-  available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
 
   - |API| Deprecate ``precomputed`` parameter in function
   :func:`manifold.t_sne.trustworthiness`. Instead, the new parameter
