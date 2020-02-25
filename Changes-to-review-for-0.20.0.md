@@ -6,10 +6,6 @@
 
 W[EB]
 
-- |Feature| Partial AUC is available via ``max_fpr`` parameter in
-  :func:`metrics.roc_auc_score`. :issue:`3840` by
-  :user:`Alexander Niederbühl <Alexander-N>`.
-
 - |Feature| A scorer based on :func:`metrics.brier_score_loss` is also
   available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
 
