@@ -3,13 +3,8 @@ Scorers don't have docstrings:
 - |Feature| A scorer based on :func:`metrics.brier_score_loss` is also
   available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
 
-## EK
-- |MajorFeature| Added the :func:`metrics.davies_bouldin_score` metric for
-  evaluation of clustering models without a ground truth. :issue:`10827` by
-  :user:`Luis Osa <logc>`.
--------------
 
-W[EB]
+Not sure:
 
 - |Fix| Fixed a bug in :class:`linear_model.SGDClassifier`,
   :class:`linear_model.SGDRegressor`,
@@ -20,18 +15,11 @@ W[EB]
   and set by default to 5. Previous behavior is equivalent to setting the
   parameter to 1. :issue:`9043` by `Tom Dupre la Tour`_.
 
+## EK
 
-- |Feature| :class:`linear_model.SGDClassifier`,
-  :class:`linear_model.SGDRegressor`,
-  :class:`linear_model.PassiveAggressiveClassifier`,
-  :class:`linear_model.PassiveAggressiveRegressor` and
-  :class:`linear_model.Perceptron` now expose ``early_stopping``,
-  ``validation_fraction`` and ``n_iter_no_change`` parameters, to stop
-  optimization monitoring the score on a validation set. A new learning rate
-  ``"adaptive"`` strategy divides the learning rate by 5 each time
-  ``n_iter_no_change`` consecutive epochs fail to improve the model.
-  :issue:`9043` by `Tom Dupre la Tour`_.
+-------------
 
+W[EB]
 
 - |MajorFeature| Added :class:`impute.MissingIndicator` which generates a
   binary indicator for missing values. :issue:`8075` by :user:`Maniteja Nandana
