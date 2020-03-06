@@ -4,55 +4,11 @@ Scorers don't have docstrings:
   available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
 
 
-Not sure:
-
-- |Fix| Fixed a bug in :class:`linear_model.SGDClassifier`,
-  :class:`linear_model.SGDRegressor`,
-  :class:`linear_model.PassiveAggressiveClassifier`,
-  :class:`linear_model.PassiveAggressiveRegressor` and
-  :class:`linear_model.Perceptron`, where the stopping criterion was stopping
-  the algorithm before convergence. A parameter ``n_iter_no_change`` was added
-  and set by default to 5. Previous behavior is equivalent to setting the
-  parameter to 1. :issue:`9043` by `Tom Dupre la Tour`_.
-
 ## EK
 
 -------------
 
 W[EB]
-
-- |MajorFeature| Added :class:`impute.MissingIndicator` which generates a
-  binary indicator for missing values. :issue:`8075` by :user:`Maniteja Nandana
-  <maniteja123>` and :user:`Guillaume Lemaitre <glemaitre>`.
-
-- |Feature| The :class:`impute.SimpleImputer` has a new strategy,
-  ``'constant'``, to complete missing values with a fixed one, given by the
-  ``fill_value`` parameter. This strategy supports numeric and non-numeric
-  data, and so does the ``'most_frequent'`` strategy now. :issue:`11211` by
-  :user:`Jeremie du Boisberranger <jeremiedbb>`.
-
-- New module, adopting ``preprocessing.Imputer`` as
-  :class:`impute.SimpleImputer` with minor changes (see under preprocessing
-  below).
-
-- |Feature| :class:`feature_selection.RFECV`'s fit method now supports
-  :term:`groups`.  :issue:`9656` by :user:`Adam Greenhall <adamgreenhall>`.
-
-
-- |Feature| Added ``min_features_to_select`` parameter to
-  :class:`feature_selection.RFECV` to bound evaluated features counts.
-  :issue:`11293` by :user:`Brent Yi <brentyi>`.
-
-
-- |Feature| Added select K best features functionality to
-  :class:`feature_selection.SelectFromModel`.
-  :issue:`6689` by :user:`Nihar Sheth <nsheth12>` and
-  :user:`Quazi Rahman <qmaruf>`.
-
-
-- |Enhancement| ``idf_`` can now be set on a
-  :class:`feature_extraction.text.TfidfTransformer`.
-  :issue:`10899` by :user:`Sergey Melderis <serega>`.
 
 - |Feature| Enable the call to :term:`get_feature_names` in unfitted
   :class:`feature_extraction.text.CountVectorizer` initialized with a
