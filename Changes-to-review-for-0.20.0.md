@@ -3,35 +3,13 @@ Scorers don't have docstrings:
 - |Feature| A scorer based on :func:`metrics.brier_score_loss` is also
   available. :issue:`9521` by :user:`Hanmin Qin <qinhanmin2014>`.
 
-
-## EK
-
--------------
-
-W[EB]
+Not sure:
 
 - |Feature| Enable the call to :term:`get_feature_names` in unfitted
   :class:`feature_extraction.text.CountVectorizer` initialized with a
   vocabulary. :issue:`10908` by :user:`Mohamed Maskani <maskani-moh>`.
 
-- |Feature| Added ``named_estimators_`` parameter in
-  :class:`ensemble.VotingClassifier` to access fitted estimators.
-  :issue:`9157` by :user:`Herilalaina Rakotoarison <herilalaina>`.
-
-
-- |Feature| :class:`ensemble.GradientBoostingClassifier` and
-  :class:`ensemble.GradientBoostingRegressor` now support early stopping
-  via ``n_iter_no_change``, ``validation_fraction`` and ``tol``. :issue:`7071`
-  by `Raghav RV`_
-
-
-- |Feature| :class:`dummy.DummyRegressor` now has a ``return_std`` option in its
-  ``predict`` method. The returned standard deviations will be zeros.
-
-- |Feature| :class:`dummy.DummyClassifier` and :class:`dummy.DummyRegressor` now
-  only require X to be an object with finite length or shape. :issue:`9832` by
-  :user:`Vrishank Bhardwaj <vrishank97>`.
-
+_________________________________________
 
 - |Feature| |Fix| :class:`decomposition.SparsePCA` now exposes
   ``normalize_components``. When set to True, the train and test data are
