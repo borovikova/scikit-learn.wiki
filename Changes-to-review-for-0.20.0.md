@@ -9,49 +9,19 @@ Not sure:
   :class:`feature_extraction.text.CountVectorizer` initialized with a
   vocabulary. :issue:`10908` by :user:`Mohamed Maskani <maskani-moh>`.
 
-_________________________________________
-
-- |Feature| |Fix| :class:`decomposition.SparsePCA` now exposes
-  ``normalize_components``. When set to True, the train and test data are
-  centered with the train mean respectively during the fit phase and the
-  transform phase. This fixes the behavior of SparsePCA. When set to False,
-  which is the default, the previous abnormal behaviour still holds. The False
-  value is for backward compatibility and should not be used. :issue:`11585`
-  by :user:`Ivan Panico <FollowKenny>`.
-
-  - |Feature| :func:`decomposition.dict_learning` functions and models now
-  support positivity constraints. This applies to the dictionary and sparse
-  code. :issue:`6374` by :user:`John Kirkham <jakirkham>`.
-
-
 - |Feature| ``return_X_y`` parameter has been added to several dataset loaders.
   :issue:`10774` by :user:`Chris Catalfo <ccatalfo>`.
-
-
-
-- |MajorFeature| Added :func:`datasets.fetch_openml` to fetch datasets from
-  `OpenML <https://openml.org>`_. OpenML is a free, open data sharing platform
-  and will be used instead of mldata as it provides better service availability.
-  :issue:`9908` by `Andreas Müller`_ and :user:`Jan N. van Rijn <janvanrijn>`.
-
-- |Feature| In :func:`datasets.make_blobs`, one can now pass a list to the
-  ``n_samples`` parameter to indicate the number of samples to generate per
-  cluster. :issue:`8617` by :user:`Maskani Filali Mohamed <maskani-moh>` and
-  :user:`Konstantinos Katrioplas <kkatrio>`.
 
 - |Feature| Add ``filename`` attribute to :mod:`datasets` that have a CSV file.
   :issue:`9101` by :user:`alex-33 <alex-33>`
   and :user:`Maskani Filali Mohamed <maskani-moh>`.
-
-
-
+_________________________________________
 - |API| The :func:`covariance.graph_lasso`,
   :class:`covariance.GraphLasso` and :class:`covariance.GraphLassoCV` have been
   renamed to :func:`covariance.graphical_lasso`,
   :class:`covariance.GraphicalLasso` and :class:`covariance.GraphicalLassoCV`
   respectively and will be removed in version 0.22.
   :issue:`9993` by :user:`Artiem Krinitsyn <artiemq>`
-
 
 - |MajorFeature| Added the :class:`compose.TransformedTargetRegressor` which
   transforms the target y before fitting a regression model. The predictions
@@ -74,5 +44,3 @@ _________________________________________
 - |MajorFeature| :class:`cluster.AgglomerativeClustering` now supports Single
   Linkage clustering via ``linkage='single'``. :issue:`9372` by :user:`Leland
   McInnes <lmcinnes>` and :user:`Steve Astels <sastels>`.
-
-
